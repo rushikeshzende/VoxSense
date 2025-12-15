@@ -1,0 +1,11 @@
+streamlit
+sounddevice
+scipy
+numpy
+torch
+torchaudio
+transformers
+scikit-learn
+joblib
+matplotlib
+seaborn

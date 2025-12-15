@@ -1,4 +1,4 @@
-cat <<EOF > .gitignore
+cat > .gitignore <<EOF
 # Virtual environments
 whisper_env/
 .venv/
